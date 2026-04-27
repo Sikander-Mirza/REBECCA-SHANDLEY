@@ -31,7 +31,7 @@ const Index = () => {
         <img
           src={heroImage}
           alt="Featured runway photo"
-          className="w-full h-full object-cover"
+          className="h-full w-full object-cover"
         />
         <div className="absolute inset-0 bg-foreground/20" />
         <motion.div
