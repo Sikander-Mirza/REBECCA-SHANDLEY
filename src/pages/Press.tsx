@@ -2,8 +2,7 @@ import { motion } from "framer-motion";
 import Layout from "@/components/Layout";
 import PhotoGrid, { type GridImage } from "@/components/PhotoGrid";
 
-// ---- Import your images here ----
-// Example (replace with your real file names/paths):
+
 // BLUR
 import blur1 from "@/assets/BLUR.1.jpg";
 import blur2 from "@/assets/BLUR.2.jpg";
@@ -66,7 +65,7 @@ const Press = () => {
 
   return (
     <Layout>
-      {/* Page Title */}
+      
       <section className="page-section">
         <div className="max-w-4xl mx-auto text-center">
           <motion.h1
@@ -80,7 +79,7 @@ const Press = () => {
         </div>
       </section>
 
-      {/* Editorial Features */}
+      
       <section className="max-w-6xl mx-auto px-6 md:px-12 pb-24 space-y-16">
         <motion.h2
           initial={{ opacity: 0, y: 10 }}
@@ -92,7 +91,7 @@ const Press = () => {
           Editorial Features
         </motion.h2>
 
-        {/* BLUR */}
+        
         <div className="space-y-6">
           <h3 className="font-display text-sm md:text-base tracking-[0.35em] uppercase text-center">
             BLUR Magazine
@@ -100,7 +99,7 @@ const Press = () => {
           <PhotoGrid images={blurImages} columns={3} featuredFirst={false} />
         </div>
 
-        {/* Women’s Fitness */}
+        
         <div className="space-y-6">
           <h3 className="font-display text-sm md:text-base tracking-[0.35em] uppercase text-center">
             Women’s Fitness Magazine

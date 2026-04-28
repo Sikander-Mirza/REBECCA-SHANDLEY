@@ -36,7 +36,7 @@ const Contact = () => {
   return (
     <Layout>
       <section className="relative min-h-[calc(100vh-5rem)] flex items-center justify-center">
-        {/* Background image */}
+        
         <div className="absolute inset-0">
           <img src={contactBg} alt="" className="w-full h-full object-cover" />
           <div className="contact absolute inset-0 bg-foreground/60" />
@@ -94,7 +94,7 @@ const Contact = () => {
             </button>
           </form>
 
-          {/* Social Links */}
+          
           <div className="flex items-center justify-center gap-8 mt-16">
             <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors" aria-label="Instagram">
               <Instagram size={22} />

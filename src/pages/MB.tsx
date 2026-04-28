@@ -22,13 +22,13 @@ const eventImages: GridImage[] = [
   { src: portfolio4, alt: "Professional event" },
   { src: portfolio5, alt: "Professional event" },
 
-  // full-width item exactly here
+  
   {
   src: portfolio6,
   alt: "Professional event",
   fullWidth: true,
   fit: "cover",
-  positionClass: "object-[50%_30%]" // adjust if heads get cropped
+  positionClass: "object-[50%_30%]" 
 },
 
   { src: portfolio7, alt: "Professional event" },

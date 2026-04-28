@@ -26,7 +26,7 @@ const Index = () => {
 
   return (
     <Layout>
-      {/* Hero */}
+      
       <section className="relative h-[70vh] md:h-[85vh] overflow-hidden">
         <img
           src={heroImage}

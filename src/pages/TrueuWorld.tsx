@@ -23,12 +23,12 @@ const TrueuWorld = () => {
 
   return (
     <Layout>
-      {/* ...your text section stays the same... */}
+      
 
       <section className="max-w-6xl mx-auto px-6 md:px-12 pb-24 space-y-3">
         <PhotoGrid images={charityImages} columns={2} />
 
-        {/* Last image full-width */}
+        
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
