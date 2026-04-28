@@ -21,10 +21,20 @@ const eventImages: GridImage[] = [
   { src: portfolio3, alt: "Professional event" },
   { src: portfolio4, alt: "Professional event" },
   { src: portfolio5, alt: "Professional event" },
-  { src: portfolio6, alt: "Professional event" },
+
+  // full-width item exactly here
+  {
+  src: portfolio6,
+  alt: "Professional event",
+  fullWidth: true,
+  fit: "cover",
+  positionClass: "object-[50%_30%]" // adjust if heads get cropped
+},
+
   { src: portfolio7, alt: "Professional event" },
   { src: portfolio8, alt: "Professional event" },
 ];
+
   return (
     <Layout>
       <section className="page-section">
