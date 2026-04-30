@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import Layout from "@/components/Layout";
 import PhotoGrid from "@/components/PhotoGrid";
-import heroImage from "@/assets/homebanner.jpg";
+import heroImage from "@/assets/homebanner.png";
 import portfolio1 from "@/assets/b-01.jpg";
 import portfolio2 from "@/assets/b-03.jpg";
 // import portfolio3 from "@/assets/b-05.jpg";

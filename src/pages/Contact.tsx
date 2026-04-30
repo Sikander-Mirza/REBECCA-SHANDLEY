@@ -17,21 +17,44 @@ const Contact = () => {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
   const [errors, setErrors] = useState<Record<string, string>>({});
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    const result = contactSchema.safeParse(form);
-    if (!result.success) {
-      const fieldErrors: Record<string, string> = {};
-      result.error.errors.forEach((err) => {
-        if (err.path[0]) fieldErrors[err.path[0] as string] = err.message;
-      });
-      setErrors(fieldErrors);
-      return;
-    }
-    setErrors({});
-    toast({ title: "Message sent", description: "Thank you for reaching out. I'll get back to you soon!" });
+ const handleSubmit = async (e: React.FormEvent) => {
+  e.preventDefault();
+
+  const result = contactSchema.safeParse(form);
+  if (!result.success) {
+    const fieldErrors: Record<string, string> = {};
+    result.error.errors.forEach((err) => {
+      if (err.path[0]) fieldErrors[err.path[0] as string] = err.message;
+    });
+    setErrors(fieldErrors);
+    return;
+  }
+
+  setErrors({});
+
+  try {
+    const res = await fetch("http://localhost:5000/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(form),
+    });
+
+    if (!res.ok) throw new Error("Request failed");
+
+    toast({
+      title: "Message sent",
+      description: "Thank you for reaching out. I'll get back to you soon!",
+    });
+
     setForm({ name: "", email: "", message: "" });
-  };
+  } catch (err) {
+    toast({
+      title: "Error",
+      description: "Message could not be sent. Please try again.",
+      variant: "destructive",
+    });
+  }
+};
 
   return (
     <Layout>
@@ -96,15 +119,15 @@ const Contact = () => {
 
           
           <div className="flex items-center justify-center gap-8 mt-16">
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors" aria-label="Instagram">
+            <a href="https://www.instagram.com/rebeccashandley?igsh=MWUzMXl4dDV2cDBwdw%3D%3D&utm_source=qr " target="_blank" rel="noopener noreferrer" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors" aria-label="Instagram">
               <Instagram size={22} />
             </a>
-            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors" aria-label="TikTok">
+            <a href="https://www.tiktok.com/@rebeccashandley?_r=1&_t=ZS-95xiCCZHQpg" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors" aria-label="TikTok">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
               </svg>
             </a>
-            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors" aria-label="Facebook">
+            <a href="https://www.facebook.com/share/1AQEA4G6hJ/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors" aria-label="Facebook">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
               </svg>
