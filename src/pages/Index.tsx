@@ -27,28 +27,36 @@ const Index = () => {
   return (
     <Layout>
       
-      <section className="relative h-[70vh] md:h-[85vh] overflow-hidden">
-        <img
-          src={heroImage}
-          alt="Featured runway photo"
-          className="h-full w-full object-cover"
-        />
-        <div className="absolute inset-0 bg-foreground/20" />
-        <motion.div
-  initial={{ opacity: 0, y: 30 }}
-  animate={{ opacity: 1, y: 0 }}
-  transition={{ duration: 1, delay: 0.3 }}
-  className="absolute inset-0 flex flex-col items-center justify-center text-primary-foreground px-4 text-center"
->
-  <h1 className="heading-display whitespace-nowrap text-[clamp(28px,7vw,96px)] tracking-[0.2em]">
-    Rebecca Shandley
-  </h1>
+      <section className="relative h-[55vh] sm:h-[65vh] md:h-[85vh] overflow-hidden">
+  <img
+    src="https://res.cloudinary.com/dwul2hfvj/image/upload/v1778501703/ChatGPT_Image_May_11_2026_05_12_43_PM_b24tt8.png"
+    alt="Featured runway photo"
+    className="
+      h-full
+      w-full
+      object-cover
+      object-[23%_center]
+      md:object-center
+    "
+  />
 
-  <p className="mt-4 max-w-[92vw] text-center px-4 text-[clamp(10px,2.4vw,14px)] tracking-[0.35em] uppercase font-body opacity-80">
-  Model · Miss Supranational Australia · CEO · Philanthropist
-</p>
-</motion.div>
-      </section>
+  <div className="absolute inset-0 bg-black/20" />
+
+  <motion.div
+    initial={{ opacity: 0, y: 30 }}
+    animate={{ opacity: 1, y: 0 }}
+    transition={{ duration: 1, delay: 0.3 }}
+    className="absolute inset-0 flex flex-col items-center justify-center text-white px-4 text-center"
+  >
+    <h1 className="heading-display text-[clamp(24px,7vw,96px)] tracking-[0.15em]">
+      Rebecca Shandley
+    </h1>
+
+    <p className="mt-4 max-w-[95vw] text-center text-[clamp(10px,2.4vw,14px)] tracking-[0.25em] uppercase opacity-90">
+      Model · Miss Supranational Australia · CEO · Philanthropist
+    </p>
+  </motion.div>
+</section>
 
       {/* Intro */}
       <section className="page-section text-center">

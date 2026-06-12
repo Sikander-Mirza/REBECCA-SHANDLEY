@@ -32,7 +32,7 @@ const About = () => {
                 Rebecca Shandley is a model, entrepreneur, CEO and Director of a global charity, as well as the reigning Miss Supranational Australia 2026, a beauty pageant celebrated as one of the world’s most prestigious pageants. As she prepares to proudly represent Australia on the international stage in July, she honours the role with the deepest gratitude and responsibility.
               </p>
               <p>
-                As a model, she has worked with leading photographers, designers, and brands across Australia and internationally, taking her to shoot in Vietnam, Dubai, Thailand and the Philippines. Her versatility spans across runway, editorial, commercial, and beauty.</p>
+                As a model, she has worked with leading photographers, designers, and brands across Australia and internationally, taking her to shoot in Vietnam, United Arab Emirates, Thailand and the Philippines. Her versatility spans across runway, editorial, commercial, and beauty.</p>
               <p>
                 Driven by purpose, she is the CEO and Director of TRUEU World, a global charity that she leads with a mission to educate, empower, and unite communities to create meaningful, sustainable change. Through strategic initiatives in Australia and internationally, she has developed programs that promote dignity, choice, and opportunity for those most in need. Her leadership is grounded in empathy and guided by a clear vision for impact.
               </p>
